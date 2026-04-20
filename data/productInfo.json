@@ -1,0 +1,19 @@
+{   
+    "products": [
+    {
+        "sku":"item0001",
+        "name": "apple",
+        "price": 5
+    },
+    {
+        "sku":"item0002",
+        "name": "banana",
+        "price": 8
+    },
+    {
+        "sku":"item0003",
+        "name": "avocado",
+        "price": 13
+    }
+]
+}
