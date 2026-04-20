@@ -13,7 +13,6 @@ Fruit-Shop is a functional frontend application that simulates an online shoppin
 
 ## 📦 Features
 * **Product Gallery:** Displays a curated list of fruits (currently 3 products).
-* **Responsive Design:** Optimized for viewing on different screen sizes.
 * **Type Safety:** Built with TypeScript to ensure robust component props and data structures.
 * **State Management:** Demonstrates early handling of local component state.
 
